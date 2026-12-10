@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/bin/Debug/net10.0/PaginasAmarillasAytoGijon
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/bin/Debug/net10.0/PaginasAmarillasAytoGijon.deps.json
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/bin/Debug/net10.0/PaginasAmarillasAytoGijon.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/bin/Debug/net10.0/PaginasAmarillasAytoGijon.dll
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/bin/Debug/net10.0/PaginasAmarillasAytoGijon.pdb
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/PaginasAmarillasAytoGijon.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/PaginasAmarillasAytoGijon.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/PaginasAmarillasAytoGijon.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/PaginasAmarillasAytoGijon.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/PaginasAmarillasAytoGijon.dll
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/refint/PaginasAmarillasAytoGijon.dll
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/PaginasAmarillasAytoGijon.pdb
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/PaginasAmarillasAytoGijon.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dotnet/PaginasAmarillasAytoGijon/obj/Debug/net10.0/ref/PaginasAmarillasAytoGijon.dll

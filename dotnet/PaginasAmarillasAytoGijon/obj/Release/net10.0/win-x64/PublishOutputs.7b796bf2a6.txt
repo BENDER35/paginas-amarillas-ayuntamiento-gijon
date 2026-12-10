@@ -1,0 +1,2 @@
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dist/win-x64/PaginasAmarillasAytoGijon.pdb
+/home/bender/Descargas/paginas_amarillas_ayto_gijon/dist/win-x64/PaginasAmarillasAytoGijon.exe

@@ -1,0 +1,8 @@
+dist/
+bin/
+obj/
+*.class
+**/bin/
+**/obj/
+*.zip
+*.zip.sha256
