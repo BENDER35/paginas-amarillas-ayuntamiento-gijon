@@ -6,3 +6,7 @@ obj/
 **/obj/
 *.zip
 *.zip.sha256
+
+sos_out/
+__pycache__/
+*.class
